@@ -7,6 +7,7 @@ This project measures how well a neural network can play timed Marathon Tetris. 
 ## Project files
 
 - [Executed project notebook](final-project.ipynb)
+- [Final IEEE report (Word)](report/Training%20a%20Neural%20Network%20to%20play%20Tetris.docx)
 - [Narrated presentation slides](presentation/Errick%20Lisk%20FinaL%20presentation.pptx)
 - [Dataset ZIP](dataset/marathon-dataset.zip)
 - [Gameplay demo](demo.mp4) · score network initialized from board training, seed 21000
