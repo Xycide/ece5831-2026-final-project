@@ -10,6 +10,7 @@ This project measures how well a neural network can play timed Marathon Tetris. 
 - [Narrated presentation slides](presentation/Errick%20Lisk%20FinaL%20presentation.pptx)
 - [Dataset ZIP](dataset/marathon-dataset.zip)
 - [Gameplay demo](demo.mp4) · score network initialized from board training, seed 21000
+- [Google Drive submission folder](https://drive.google.com/drive/folders/1P7gJ3BndZvN7fVrbx4RFa0sT5xfYXuX2)
 
 ## Run the project
 
