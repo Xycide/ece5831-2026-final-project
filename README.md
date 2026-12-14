@@ -11,10 +11,8 @@ This project measures how well a neural network can play timed Marathon Tetris. 
 - [Dataset ZIP](dataset/marathon-dataset.zip)
 - [Gameplay demo](demo.mp4) · score network initialized from board training, seed 21000
 
-The final Word report is pending.
-
 ## Run the project
 
 1. Extract the dataset ZIP to a separate working folder. From that folder, use a Python 3.12 environment and run `python -m pip install -r requirements.txt`.
 2. Select that Python environment in Jupyter or VS Code. Open `final-project.ipynb` from the repository root and run all cells. The notebook opens the dataset ZIP automatically, replays a saved model, and rebuilds the results table and figure.
-3. To play the simulator, run `python src/play.py` from the extracted folder. Its `README.md` documents the training data and the commands to reproduce the full experiment.
+3. To play the simulator, run `python src/play.py` from the extracted folder. To replay the demo with the same model and seed, run `python src/play.py --mode dqn --model models/marathon_points/dqn.npz --seed 21000`. The extracted `README.md` documents the training data and the commands to reproduce the full experiment.
